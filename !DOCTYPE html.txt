@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vihan | Web Developer</title>
+
+<style>
+body {
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color:white;
+}
+
+header {
+  text-align:center;
+  padding:60px 20px;
+}
+
+h1 {
+  font-size:50px;
+  color:#38bdf8;
+  text-shadow:0 0 20px #38bdf8;
+}
+
+p {
+  color:#cbd5f5;
+}
+
+section {
+  padding:40px;
+  text-align:center;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  margin:20px auto;
+  padding:20px;
+  width:80%;
+  border-radius:15px;
+  backdrop-filter: blur(10px);
+  box-shadow:0 0 20px rgba(56,189,248,0.2);
+}
+
+.btn {
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 25px;
+  background:#38bdf8;
+  color:#000;
+  text-decoration:none;
+  border-radius:25px;
+  font-weight:bold;
+  box-shadow:0 0 15px #38bdf8;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1>Vihan</h1>
+  <p>Creative Web Developer | Building Modern & Fast Websites</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <div class="card">
+    I am a passionate web developer who creates clean, modern and user-friendly websites.
+    I focus on design, performance, and delivering high-quality work for clients worldwide.
+  </div>
+</section>
+
+<section>
+  <h2>Services</h2>
+  <div class="card">⚡ Business Websites</div>
+  <div class="card">🚀 Landing Pages</div>
+  <div class="card">💼 Portfolio Websites</div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <div class="card">
+    📞 Phone: 9955596026
+    <br><br>
+    <a class="btn" href="#">Hire Me</a>
+  </div>
+</section>
+
+</body>
+</html>
